@@ -1,0 +1,39 @@
+    *{
+    font-family: 'Poppins', sans-serif;
+    }
+    .h-font{
+    font-family: 'Merienda', cursive;
+    }
+    /* Chrome, Safari, Edge, Opera */
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+    }
+
+    /* Firefox */
+    input[type=number] {
+    -moz-appearance: textfield;
+    }
+
+    .h-line{
+        width: 150px;
+        height: 1.7px;
+        margin: 0 auto;
+    }
+        
+    #dashboard-menu{
+        position: fixed;
+        height: 100%;
+    }
+    
+    @media screen and (max-width:992px) {
+        #dashboard-menu{
+            height: auto;
+            width: 100%;
+            z-index: 1050;
+        }
+        #dbmain-contents{
+            margin-top: 60px;
+        }
+    }

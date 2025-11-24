@@ -1,0 +1,14 @@
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Base directory (adjust if your project folder is different)
+RewriteBase /rahul.com/
+
+# ✅ Custom SEO-friendly URL rewrite
+# Example: search-Delhi-to-Mumbai-Airplane-on-10-04-2025
+# becomes: search.php?from=Delhi&to=Mumbai&serviceType=Airplane&date=10-04-2025
+RewriteRule ^search-([a-zA-Z-]+)-to-([a-zA-Z-]+)-([a-zA-Z-]+)-on-([0-9-]+)/?$ search.php?from=$1&to=$2&serviceType=$3&date=$4 [L,QSA]
+
+# ✅ Custom 404 error page
+ErrorDocument 404 /rahul.com/404.php
